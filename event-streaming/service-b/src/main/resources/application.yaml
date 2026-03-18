@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: service_b
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: my-group
+
+server:
+  port: 8088
